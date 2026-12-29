@@ -22,7 +22,7 @@ Welcome to the official public community hub and starter repository for **[VibeA
 
 | Topic | Guide | What It Covers |
 | --- | --- | --- |
-| MCP 3D Asset Server | [vibeasset.dev/mcp-3d-assets](https://vibeasset.dev/mcp-3d-assets) | Zero-secret Claude Code, Cursor, Codex CLI & OpenCode setup, 22-tool MCP reference, quote-first guardrails |
+| MCP 3D Asset Server | [vibeasset.dev/mcp-3d-assets](https://vibeasset.dev/mcp-3d-assets) | Zero-secret Claude Code, Cursor, Codex CLI & OpenCode setup, 23-tool MCP reference, quote-first guardrails |
 | Godot 4 3D Assets | [vibeasset.dev/godot-3d-assets](https://vibeasset.dev/godot-3d-assets) | Grounded `[0,0,0]` `.glb` + `BoxShape3D` `.tscn` wrappers, static 3-LOD ZIPs, Auto-Rig & 12 motions, atomic import |
 | Unity & UE5 3D Assets | [vibeasset.dev/unity-unreal-3d-assets](https://vibeasset.dev/unity-unreal-3d-assets) | Free URP/HDRP MaskMap, DirectX `-Y` normals, ORM packing, importer scripts & static 3-LOD ZIPs |
 | Editable Parametric 3D & STL | [vibeasset.dev/editable-parametric-3d](https://vibeasset.dev/editable-parametric-3d) | Live parameter variants (1 CR), part-level edits (2 CR), rollback (1 CR), watertight Z-up mm 3D print STL |
