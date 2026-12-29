@@ -1,0 +1,13 @@
+; Engine configuration file.
+; Minimal starter for testing VibeAsset MCP transactional Godot 4 imports.
+
+config_version=5
+
+[application]
+
+config/name="VibeAsset Godot 4 MCP Starter"
+config/features=PackedStringArray("4.3", "Forward Plus")
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
