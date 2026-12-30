@@ -10,12 +10,12 @@ Welcome to the official public community hub and starter repository for **[VibeA
 - **Developer Console / 工作台**: https://vibeasset.dev/console
 - **Official MCP Registry**: [`dev.vibeasset/vibeasset`](https://registry.modelcontextprotocol.io/v0.1/servers/dev.vibeasset%2Fvibeasset/versions/latest) (`v0.1.5`)
 - **npm Package**: [`vibeasset`](https://www.npmjs.com/package/vibeasset) (`npx -y vibeasset mcp serve`)
-- **Homebrew Tap**: [`tanghui315/homebrew-vibeasset`](https://github.com/tanghui315/homebrew-vibeasset)
+- **Homebrew Tap**: [`vibeasset/homebrew-tap`](https://github.com/vibeasset/homebrew-tap)
 - **CLI Downloads / 客户端下载**: https://vibeasset.dev/downloads/cli
 - **Agent Protocol (`SKILL.md`)**: https://vibeasset.dev/SKILL.md
 - **Full Technical & Pricing Reference (`llms-full.txt`)**: https://vibeasset.dev/llms-full.txt
-- **Discussions / 社区讨论与作品展示**: https://github.com/tanghui315/vibeasset-community/discussions
-- **Issues / Bug 反馈与功能建议**: https://github.com/tanghui315/vibeasset-community/issues
+- **Discussions / 社区讨论与作品展示**: https://github.com/vibeasset/vibeasset-community/discussions
+- **Issues / Bug 反馈与功能建议**: https://github.com/vibeasset/vibeasset-community/issues
 - **Support Email / 支持邮箱**: support@vibeasset.dev
 
 ## Guides & Technical Comparisons / 专题指南
@@ -33,7 +33,7 @@ Welcome to the official public community hub and starter repository for **[VibeA
 ```bash
 # Install the verified native CLI (SHA-256 pinned)
 curl -fsSL https://vibeasset.dev/install.sh | sh
-# Or Homebrew: brew install tanghui315/vibeasset/vibeasset
+# Or Homebrew: brew install vibeasset/tap/vibeasset
 # Or npm:      npm install -g vibeasset
 
 # Authenticate locally (token is stored in your OS Keychain, never in mcp.json)

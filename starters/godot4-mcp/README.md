@@ -18,7 +18,7 @@ Minimal Godot 4.3+ starter configured for **zero-secret** VibeAsset stdio MCP us
 ```bash
 # 1. Install VibeAsset CLI (macOS / Linux)
 curl -fsSL https://vibeasset.dev/install.sh | sh
-# Or: brew install tanghui315/vibeasset/vibeasset
+# Or: brew install vibeasset/tap/vibeasset
 # Or: npm install -g vibeasset
 
 # 2. Authenticate (token stays in your OS Keychain) & bind this project

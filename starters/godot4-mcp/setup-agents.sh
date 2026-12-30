@@ -4,7 +4,7 @@ set -euo pipefail
 if ! command -v vibeasset >/dev/null 2>&1; then
   echo "vibeasset CLI not found. Install via:"
   echo "  curl -fsSL https://vibeasset.dev/install.sh | sh"
-  echo "  # or: brew install tanghui315/vibeasset/vibeasset"
+  echo "  # or: brew install vibeasset/tap/vibeasset"
   echo "  # or: npm install -g vibeasset"
   exit 1
 fi
